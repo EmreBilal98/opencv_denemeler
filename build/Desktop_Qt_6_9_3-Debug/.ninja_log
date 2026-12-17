@@ -1,0 +1,6 @@
+# ninja log v6
+1	65	1797509718628400752	build.ninja	365d5fe6585ade04
+1	1055	1796901371983984451	CMakeFiles/opencv_tutorial_1.dir/main.cpp.o	b8ef1fc4a5a98cfd
+1055	1499	1796901373037510878	opencv_tutorial_1	b2c8de16873cc4e6
+0	1311	1797509719982723220	CMakeFiles/opencv_tutorial_1.dir/001_filter_opencv.cpp.o	eb77de168b777d6d
+1311	2035	1797509721293067690	opencv_tutorial_1	a8701864e49e901e

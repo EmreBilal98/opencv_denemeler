@@ -1,0 +1,7 @@
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/opencv_tutorial_1.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/edit_cache.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/rebuild_cache.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/list_install_components.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/install.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/install/local.dir
+/home/bilal/bilal/openCV/workspace/opencv_tutorial_1/build/Desktop_Qt_6_9_3-Debug/CMakeFiles/install/strip.dir
