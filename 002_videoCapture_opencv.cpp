@@ -31,7 +31,7 @@ int main()
 
 
 
-    if(frame == false  || cv::waitKey(delay)>=0){//video biterse veya herhangi bir tuşa basılırsa,waitkey()==27 esc ye denk gelir
+    if(frame == false  || cv::waitKey(delay)>=0){//video biterse veya herhangi bir tuşa basılırsa,waitkey()==27 esc ye denk gelir,delay burda video sahne geçiş süresini ayarlıyor
         cv::destroyWindow("Video");//pencereyi öldür
         break;
     }
