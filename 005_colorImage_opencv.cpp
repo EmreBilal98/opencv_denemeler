@@ -7,8 +7,8 @@ using namespace cv;
 
 int main()
 {
-    // 3 kanalli yani BGR goruntu olustur
-    cv::Mat createimg(300, 300, CV_8UC3, Scalar(255, 255, 0));		// height, width, 3 kanalli 8 bits color, Scalar(Blue, Green, Red)
+    // 3 kanalli BGR goruntu olustur.opencv tarihsel olarak BGR olarak desteklendiği için RGB değil
+    cv::Mat createimg(450, 450, CV_8UC3, Scalar(255, 255, 0));		// height, width, 3 kanalli 8 bits color, Scalar(Blue, Green, Red)
 
     cv::namedWindow("create image");
     cv::imshow("create image",createimg);

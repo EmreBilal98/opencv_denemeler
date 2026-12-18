@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(OpenCV REQUIRED)
 include_directories(${OpenCV_INCLUDE_DIRS})
 
-add_executable(opencv_tutorial_1 005_colorImage_opencv.cpp)
+add_executable(opencv_tutorial_1 006_RGB_to_Gray_opencv.cpp)
 target_link_libraries(opencv_tutorial_1 PRIVATE ${OpenCV_LIBS})
 
 
