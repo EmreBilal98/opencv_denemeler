@@ -4,16 +4,15 @@
 #include<iostream>
 
 using namespace std;
-using namespace cv;
 
 
 int main()
 {
-    Mat orgimg, negimg;
-    orgimg = imread("/home/bilal/Desktop/sumela-manastiri.jpg");
+    cv::Mat orgimg, negimg;
+    orgimg = cv::imread("/home/bilal/Desktop/sumela-manastiri.jpg");
 
     // orgimg matrisinin tum degerleri bitwise logic not islevi ile negative matris elde edilir
-    bitwise_not(orgimg, negimg);
+    cv::bitwise_not(orgimg, negimg);
 
     cout<<"org image pixel:"<<orgimg.col(22).row(14)<<endl;//[43,32,5]
     cout<<"negative filtered image pixel:"<<negimg.col(22).row(14)<<endl;//[212,223,250]
@@ -28,8 +27,8 @@ int main()
         cout << "G: " << (int)piksel[1] << endl;
         cout << "R: " << (int)piksel[2] << endl;
     */
-    imshow("original image", orgimg);
-    imshow("negative image", negimg);
-    waitKey(0);
+    cv::imshow("original image", orgimg);
+    cv::imshow("negative image", negimg);
+    cv::waitKey(0);
     return 0;
 }
