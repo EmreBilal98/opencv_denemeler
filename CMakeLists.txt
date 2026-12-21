@@ -8,7 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(OpenCV REQUIRED)
 include_directories(${OpenCV_INCLUDE_DIRS})
 
-add_executable(opencv_tutorial_1 010_contrast_editing_opencv.cpp)
+add_executable(opencv_tutorial_1 011_Trackbar_opencv.cpp)
 target_link_libraries(opencv_tutorial_1 PRIVATE ${OpenCV_LIBS})
 
 
